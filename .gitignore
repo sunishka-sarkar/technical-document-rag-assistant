@@ -1,0 +1,25 @@
+# Virtual Environment
+venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Environment Variables
+.env
+
+# Streamlit Cache
+.streamlit/secrets.toml
+
+# Uploaded PDFs
+data/pdfs/
+
+# Vector Database
+vectorstore/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/

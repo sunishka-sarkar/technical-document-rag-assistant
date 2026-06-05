@@ -1,0 +1,118 @@
+/* ---------- GLOBAL ---------- */
+
+.stApp {
+    background-color: #0F172A;
+}
+
+.block-container {
+    max-width: 1200px;
+    padding-top: 1.5rem;
+}
+
+/* ---------- TEXT ---------- */
+
+body,
+p,
+span,
+label,
+div {
+    color: #E2E8F0 !important;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    color: #F8FAFC !important;
+}
+
+/* ---------- SIDEBAR ---------- */
+
+[data-testid="stSidebar"] {
+    background-color: #172554;
+}
+
+[data-testid="stSidebar"] * {
+    color: #E2E8F0 !important;
+}
+
+/* ---------- METRIC CARDS ---------- */
+
+[data-testid="stMetric"] {
+    background: #CBD5E1;
+    border-radius: 14px;
+    padding: 16px;
+    border: none;
+}
+
+/* Metric labels */
+
+[data-testid="stMetricLabel"] * {
+    color: #1E293B !important;
+    font-weight: 700 !important;
+}
+
+/* Metric values */
+
+[data-testid="stMetricValue"] * {
+    color: #0F172A !important;
+    font-weight: 800 !important;
+}
+
+/* ---------- FILE UPLOADER ---------- */
+
+[data-testid="stFileUploader"] {
+    background-color: #1E293B;
+    border: 1px solid #334155;
+    border-radius: 12px;
+    padding: 15px;
+}
+
+[data-testid="stFileUploader"] * {
+    color: #E2E8F0 !important;
+}
+
+/* ---------- BUTTONS ---------- */
+
+.stButton > button {
+    background-color: #14B8A6;
+    color: white;
+    border-radius: 10px;
+    border: none;
+    font-weight: 600;
+    height: 3rem;
+}
+
+.stButton > button:hover {
+    background-color: #0D9488;
+}
+
+/* ---------- CHAT ---------- */
+
+.stChatMessage {
+    border-radius: 14px;
+}
+
+/* ---------- SOURCES ---------- */
+
+.source-box {
+    background-color: #1E293B;
+    border-radius: 10px;
+    padding: 12px;
+    margin-bottom: 8px;
+    border: 1px solid #334155;
+}
+
+/* ---------- HEADER ---------- */
+
+.main-title {
+    text-align: center;
+}
+
+.subtitle {
+    text-align: center;
+    color: #CBD5E1 !important;
+    margin-bottom: 25px;
+}
